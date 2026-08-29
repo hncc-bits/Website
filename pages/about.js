@@ -40,8 +40,8 @@ function About() {
             the organization all the very best. It makes me honored to be
             associated with a club of such kind.
           </p>
-          <h2 className="text-xl mt-6 mb-3 px-10">- Dinesh Prabhakar</h2>
-          <h4 className="pl-12">Prof. In-Charge, Information Technology</h4>
+          <h2 className="text-xl mt-6 mb-3 px-10">- Khustar Ansari</h2>
+          <h4 className="pl-12">Prof. In-Charge, Computer Science And Engineering</h4>
         </div>
         <div className="mt-12 mb-6 sm:mt-8 sm:mb-4">
           <BottomGlitter text="About HnCC" />
